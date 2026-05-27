@@ -1,0 +1,21 @@
+ 
+ /*CREAR LA BASE DE DATOS*/
+ 
+CREATE DATABASE mi_base_de_datos
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_spanish_ci;
+
+ /*SELECIONAR LA BASE DE DATOS*/
+ 
+USE mi_base_de_datos;
+
+ /*CREAR TABLA*/
+
+CREATE TABLE usuarios (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(50) NOT NULL,
+    apellido VARCHAR(50) NOT NULL,
+    correo VARCHAR(100) UNIQUE NOT NULL,
+    fecha_registro TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) CHARACTER SET utf8mb4 COLLATE utf8mb4_spanish_ci;
+ 
